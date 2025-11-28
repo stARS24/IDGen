@@ -1,0 +1,184 @@
+{
+  "issues": [
+    {
+      "id": "edu_001",
+      "category": "Education",
+      "title": "Digital Divide in Rural Schools",
+      "description": "Lack of internet connectivity and digital devices in rural educational institutions",
+      "severity": "high",
+      "affected_population": "rural students",
+      "sdg_goals": [4, 10]
+    },
+    {
+      "id": "edu_002",
+      "category": "Education",
+      "title": "Adult Literacy Gaps",
+      "description": "High rates of illiteracy among adults, especially women in developing regions",
+      "severity": "high",
+      "affected_population": "adults, women",
+      "sdg_goals": [4, 5]
+    },
+    {
+      "id": "edu_003",
+      "category": "Education",
+      "title": "STEM Education Access",
+      "description": "Limited access to quality STEM education for underprivileged students",
+      "severity": "medium",
+      "affected_population": "underprivileged students",
+      "sdg_goals": [4, 9]
+    },
+    {
+      "id": "health_001",
+      "category": "Healthcare",
+      "title": "Mental Health Stigma",
+      "description": "Social stigma preventing people from seeking mental health support",
+      "severity": "high",
+      "affected_population": "general population",
+      "sdg_goals": [3]
+    },
+    {
+      "id": "health_002",
+      "category": "Healthcare",
+      "title": "Maternal Healthcare Access",
+      "description": "Inadequate prenatal and postnatal care in remote areas",
+      "severity": "high",
+      "affected_population": "pregnant women, mothers",
+      "sdg_goals": [3, 5]
+    },
+    {
+      "id": "health_003",
+      "category": "Healthcare",
+      "title": "Elderly Care Shortage",
+      "description": "Insufficient support systems for aging population",
+      "severity": "medium",
+      "affected_population": "elderly",
+      "sdg_goals": [3]
+    },
+    {
+      "id": "env_001",
+      "category": "Environment",
+      "title": "Plastic Waste in Communities",
+      "description": "Excessive single-use plastic waste polluting neighborhoods",
+      "severity": "high",
+      "affected_population": "urban residents",
+      "sdg_goals": [11, 12, 14]
+    },
+    {
+      "id": "env_002",
+      "category": "Environment",
+      "title": "Urban Green Space Deficit",
+      "description": "Lack of parks and green spaces in densely populated areas",
+      "severity": "medium",
+      "affected_population": "urban residents",
+      "sdg_goals": [11, 15]
+    },
+    {
+      "id": "env_003",
+      "category": "Environment",
+      "title": "Water Conservation Awareness",
+      "description": "Low awareness about water conservation in drought-prone regions",
+      "severity": "high",
+      "affected_population": "communities in water-scarce areas",
+      "sdg_goals": [6, 13]
+    },
+    {
+      "id": "poverty_001",
+      "category": "Poverty & Inequality",
+      "title": "Food Insecurity",
+      "description": "Families struggling to access nutritious meals regularly",
+      "severity": "high",
+      "affected_population": "low-income families",
+      "sdg_goals": [1, 2]
+    },
+    {
+      "id": "poverty_002",
+      "category": "Poverty & Inequality",
+      "title": "Homelessness",
+      "description": "Increasing number of people without stable housing",
+      "severity": "high",
+      "affected_population": "homeless individuals",
+      "sdg_goals": [1, 11]
+    },
+    {
+      "id": "poverty_003",
+      "category": "Poverty & Inequality",
+      "title": "Youth Unemployment",
+      "description": "High unemployment rates among young adults",
+      "severity": "high",
+      "affected_population": "youth, young adults",
+      "sdg_goals": [8, 10]
+    },
+    {
+      "id": "social_001",
+      "category": "Social Issues",
+      "title": "Elderly Isolation",
+      "description": "Senior citizens experiencing loneliness and social isolation",
+      "severity": "medium",
+      "affected_population": "elderly",
+      "sdg_goals": [3, 10]
+    },
+    {
+      "id": "social_002",
+      "category": "Social Issues",
+      "title": "Refugee Integration",
+      "description": "Challenges in integrating refugees into local communities",
+      "severity": "high",
+      "affected_population": "refugees, immigrants",
+      "sdg_goals": [10, 16]
+    },
+    {
+      "id": "social_003",
+      "category": "Social Issues",
+      "title": "Domestic Violence",
+      "description": "Lack of support systems for domestic violence survivors",
+      "severity": "high",
+      "affected_population": "women, children",
+      "sdg_goals": [5, 16]
+    },
+    {
+      "id": "tech_001",
+      "category": "Technology Access",
+      "title": "Digital Literacy Gap",
+      "description": "Lack of basic digital skills among older adults",
+      "severity": "medium",
+      "affected_population": "elderly, low-income adults",
+      "sdg_goals": [4, 9]
+    },
+    {
+      "id": "tech_002",
+      "category": "Technology Access",
+      "title": "E-Waste Management",
+      "description": "Improper disposal of electronic waste",
+      "severity": "medium",
+      "affected_population": "urban communities",
+      "sdg_goals": [12, 13]
+    },
+    {
+      "id": "disability_001",
+      "category": "Disability Support",
+      "title": "Accessibility Barriers",
+      "description": "Public spaces and services not accessible to people with disabilities",
+      "severity": "high",
+      "affected_population": "people with disabilities",
+      "sdg_goals": [10, 11]
+    },
+    {
+      "id": "disability_002",
+      "category": "Disability Support",
+      "title": "Employment Discrimination",
+      "description": "Limited job opportunities for people with disabilities",
+      "severity": "high",
+      "affected_population": "people with disabilities",
+      "sdg_goals": [8, 10]
+    },
+    {
+      "id": "youth_001",
+      "category": "Youth Development",
+      "title": "After-School Program Shortage",
+      "description": "Lack of safe, productive after-school activities for children",
+      "severity": "medium",
+      "affected_population": "children, youth",
+      "sdg_goals": [4]
+    }
+  ]
+}

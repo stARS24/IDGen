@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDGen - Community Service Idea Generator</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1 class="logo">💡 IDGen</h1>
+                    <p class="tagline">Community Service & Social Impact</p>
+                </div>
+                <button class="btn-generate" onclick="generateIdeas()">
+                    <span class="btn-icon">✨</span>
+                    Generate Ideas
+                </button>
+            </div>
+        </header>
+
+        <!-- Statistics Dashboard -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <h3 class="stat-value" id="total-ideas">0</h3>
+                        <p class="stat-label">Total Ideas</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-content">
+                        <h3 class="stat-value" id="today-ideas">0</h3>
+                        <p class="stat-label">Generated Today</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-content">
+                        <h3 class="stat-value" id="avg-feasibility">0.0</h3>
+                        <p class="stat-label">Avg Feasibility</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🚀</div>
+                    <div class="stat-content">
+                        <h3 class="stat-value">1000+</h3>
+                        <p class="stat-label">Daily Target</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Bar -->
+        <section class="search-section">
+            <div class="search-container">
+                <input type="text" id="search-input" class="search-input" placeholder="Search ideas by keyword..."
+                    onkeyup="handleSearch(event)">
+                <button class="search-btn" onclick="searchIdeas()">🔍</button>
+            </div>
+        </section>
+
+        <!-- Ideas Grid -->
+        <section class="ideas-section">
+            <div class="section-header">
+                <h2 class="section-title">Generated Ideas</h2>
+                <div class="view-controls">
+                    <button class="view-btn active" onclick="loadIdeas()">All Ideas</button>
+                    <button class="view-btn" onclick="loadRandomIdeas()">Random Sample</button>
+                </div>
+            </div>
+
+            <div id="ideas-grid" class="ideas-grid">
+                <!-- Ideas will be loaded here -->
+            </div>
+
+            <div id="loading" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading ideas...</p>
+            </div>
+
+            <div id="no-results" class="no-results" style="display: none;">
+                <p>No ideas found. Try generating some!</p>
+            </div>
+        </section>
+
+        <!-- Idea Detail Modal -->
+        <div id="idea-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <div id="modal-body">
+                    <h2 style="margin-bottom: 1.5rem; color: var(--text-primary);" id="modal-title">Idea Title</h2>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">📋 Description</h3>
+                        <p style="color: var(--text-secondary); line-height: 1.8;" id="modal-description">Description
+                            goes here...</p>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3><i class="fas fa-layer-group"></i> Depth Analysis</h3>
+                        <div class="depth-grid">
+                            <div class="depth-metric">
+                                <span class="label">Score</span>
+                                <span class="value" id="modal-depth-score">0.0</span>
+                            </div>
+                            <div class="depth-metric">
+                                <span class="label">Level</span>
+                                <span class="value" id="modal-depth-level">-</span>
+                            </div>
+                            <div class="depth-metric">
+                                <span class="label">Completeness</span>
+                                <span class="value" id="modal-completeness">0%</span>
+                            </div>
+                            <div class="depth-metric">
+                                <span class="label">Actionability</span>
+                                <span class="value" id="modal-actionability">0%</span>
+                            </div>
+                        </div>
+                        <div id="modal-insights" class="insights-list"></div>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3><i class="fas fa-list-ol"></i> Implementation Steps</h3>
+                        <div id="modal-steps" class="steps-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Generation Progress Modal -->
+        <div id="generation-modal" class="modal" style="display: none;">
+            <div class="modal-content generation-modal">
+                <h2>🎨 Generating Ideas...</h2>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p id="generation-status">Initializing generation engines...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

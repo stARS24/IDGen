@@ -1,0 +1,247 @@
+{
+    "patterns": [
+        {
+            "id": "pattern_001",
+            "name": "Mentorship Program",
+            "description": "Connect experienced individuals with those seeking guidance",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "volunteer mentors",
+                "coordination platform",
+                "training materials"
+            ],
+            "success_factors": [
+                "mentor training",
+                "matching algorithm",
+                "regular check-ins"
+            ]
+        },
+        {
+            "id": "pattern_002",
+            "name": "Community Workshop Series",
+            "description": "Regular educational workshops on specific topics",
+            "implementation_complexity": "low",
+            "typical_resources": [
+                "venue",
+                "instructors",
+                "materials"
+            ],
+            "success_factors": [
+                "consistent schedule",
+                "practical content",
+                "community engagement"
+            ]
+        },
+        {
+            "id": "pattern_003",
+            "name": "Resource Distribution Network",
+            "description": "Organized system for distributing essential resources",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "storage facility",
+                "volunteers",
+                "transportation"
+            ],
+            "success_factors": [
+                "needs assessment",
+                "logistics planning",
+                "volunteer coordination"
+            ]
+        },
+        {
+            "id": "pattern_004",
+            "name": "Awareness Campaign",
+            "description": "Multi-channel campaign to raise awareness about an issue",
+            "implementation_complexity": "low",
+            "typical_resources": [
+                "marketing materials",
+                "social media",
+                "community partners"
+            ],
+            "success_factors": [
+                "clear messaging",
+                "multi-channel approach",
+                "community influencers"
+            ]
+        },
+        {
+            "id": "pattern_005",
+            "name": "Digital Platform",
+            "description": "Technology solution to connect people or provide services",
+            "implementation_complexity": "high",
+            "typical_resources": [
+                "developers",
+                "hosting",
+                "user support"
+            ],
+            "success_factors": [
+                "user-friendly design",
+                "mobile accessibility",
+                "data security"
+            ]
+        },
+        {
+            "id": "pattern_006",
+            "name": "Peer Support Group",
+            "description": "Regular meetings for people facing similar challenges",
+            "implementation_complexity": "low",
+            "typical_resources": [
+                "meeting space",
+                "facilitator",
+                "refreshments"
+            ],
+            "success_factors": [
+                "safe environment",
+                "trained facilitator",
+                "regular schedule"
+            ]
+        },
+        {
+            "id": "pattern_007",
+            "name": "Skill Training Program",
+            "description": "Structured training to develop specific skills",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "trainers",
+                "equipment",
+                "curriculum"
+            ],
+            "success_factors": [
+                "industry-relevant skills",
+                "hands-on practice",
+                "certification"
+            ]
+        },
+        {
+            "id": "pattern_008",
+            "name": "Community Garden",
+            "description": "Shared space for growing food and building community",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "land",
+                "tools",
+                "seeds",
+                "water access"
+            ],
+            "success_factors": [
+                "community ownership",
+                "gardening education",
+                "harvest sharing"
+            ]
+        },
+        {
+            "id": "pattern_009",
+            "name": "Mobile Service Unit",
+            "description": "Bring services directly to underserved areas",
+            "implementation_complexity": "high",
+            "typical_resources": [
+                "vehicle",
+                "staff",
+                "equipment",
+                "supplies"
+            ],
+            "success_factors": [
+                "route planning",
+                "community trust",
+                "consistent schedule"
+            ]
+        },
+        {
+            "id": "pattern_010",
+            "name": "Volunteer Network",
+            "description": "Organized system for recruiting and managing volunteers",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "coordinator",
+                "management platform",
+                "training program"
+            ],
+            "success_factors": [
+                "clear roles",
+                "recognition system",
+                "ongoing support"
+            ]
+        },
+        {
+            "id": "pattern_011",
+            "name": "Fundraising Initiative",
+            "description": "Campaign to raise funds for a specific cause",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "marketing",
+                "donation platform",
+                "event planning"
+            ],
+            "success_factors": [
+                "compelling story",
+                "transparent reporting",
+                "donor engagement"
+            ]
+        },
+        {
+            "id": "pattern_012",
+            "name": "Partnership Program",
+            "description": "Collaborate with organizations for greater impact",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "coordination team",
+                "shared resources",
+                "communication tools"
+            ],
+            "success_factors": [
+                "aligned goals",
+                "clear agreements",
+                "regular communication"
+            ]
+        },
+        {
+            "id": "pattern_013",
+            "name": "Advocacy Campaign",
+            "description": "Organized effort to influence policy or public opinion",
+            "implementation_complexity": "high",
+            "typical_resources": [
+                "research",
+                "communications team",
+                "coalition building"
+            ],
+            "success_factors": [
+                "evidence-based messaging",
+                "stakeholder engagement",
+                "media strategy"
+            ]
+        },
+        {
+            "id": "pattern_014",
+            "name": "Community Event",
+            "description": "Large gathering to celebrate, educate, or raise awareness",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "venue",
+                "entertainment",
+                "vendors",
+                "volunteers"
+            ],
+            "success_factors": [
+                "inclusive planning",
+                "safety measures",
+                "community involvement"
+            ]
+        },
+        {
+            "id": "pattern_015",
+            "name": "Hotline Service",
+            "description": "Phone or text service for support and information",
+            "implementation_complexity": "medium",
+            "typical_resources": [
+                "trained counselors",
+                "phone system",
+                "resource database"
+            ],
+            "success_factors": [
+                "24/7 availability",
+                "trained staff",
+                "confidentiality"
+            ]
+        }
+    ]
+}
